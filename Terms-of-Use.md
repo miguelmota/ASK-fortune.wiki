@@ -1,8 +1,3 @@
-
-<h2>
-	Web Site Terms and Conditions of Use
-</h2>
-
 <h3>
 	1. Terms
 </h3>
